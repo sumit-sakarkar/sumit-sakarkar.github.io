@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sumit Sakarkar | Data Scientist · Claude Skill Builder & Open-Source Claude Skills</title>
+<meta name="description" content="Sumit Sakarkar, data scientist. Free Claude skill builder: describe a task and get a ready-to-install, security-checked Claude Agent Skill (SKILL.md). Plus open-source Claude skills: skill-lint security scanner and visa-docs-checklist.">
+<meta name="author" content="Sumit Sakarkar">
+<link rel="canonical" href="https://sumit-sakarkar.github.io/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sumit Sakarkar">
+<meta property="og:title" content="Claude Skill Builder &amp; Open-Source Claude Skills | Sumit Sakarkar">
+<meta property="og:description" content="Sumit Sakarkar, data scientist. Free Claude skill builder: describe a task and get a ready-to-install, security-checked Claude Agent Skill (SKILL.md). Plus open-source Claude skills: skill-lint security scanner and visa-docs-checklist.">
+<meta property="og:url" content="https://sumit-sakarkar.github.io/">
+<meta property="og:image" content="https://sumit-sakarkar.github.io/assets/og.png">
+<meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Claude Skill Builder &amp; Open-Source Claude Skills | Sumit Sakarkar">
+<meta name="twitter:description" content="Sumit Sakarkar, data scientist. Free Claude skill builder: describe a task and get a ready-to-install, security-checked Claude Agent Skill (SKILL.md). Plus open-source Claude skills: skill-lint security scanner and visa-docs-checklist.">
+<meta name="twitter:image" content="https://sumit-sakarkar.github.io/assets/og.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Person", "name": "Sumit Sakarkar", "jobTitle": "Data Scientist", "url": "https://sumit-sakarkar.github.io/", "sameAs": ["https://github.com/sumit-sakarkar", "https://www.linkedin.com/in/sumit-sakarkar"], "knowsAbout": ["Data science", "Machine learning", "Claude", "AI agents", "Agent Skills", "AI security"]}, {"@context": "https://schema.org", "@type": "WebSite", "name": "Sumit Sakarkar", "url": "https://sumit-sakarkar.github.io/", "author": {"@type": "Person", "name": "Sumit Sakarkar"}}, {"@context": "https://schema.org", "@type": "WebApplication", "name": "Claude Skill Builder", "url": "https://claude.ai/artifact/37PXfuaBJ79U8hqdP7bSer", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Turn a plain-language prompt into a ready-to-install, security-checked Claude Agent Skill.", "author": {"@type": "Person", "name": "Sumit Sakarkar"}}, {"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "skill-lint", "codeRepository": "https://github.com/sumit-sakarkar/skill-lint", "description": "Security scanner and linter for Claude skills. Detects prompt injection, hidden Unicode, credential theft, exfiltration and remote code, gives a 0-100 risk score, and blocks unsafe skills through Claude Code hooks.", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "author": {"@type": "Person", "name": "Sumit Sakarkar"}}, {"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "visa-docs-checklist", "codeRepository": "https://github.com/sumit-sakarkar/visa-docs-checklist", "description": "US visa and green card document checklists with a deadline calculator: H-1B grace period, 240-day rule, OPT and STEM OPT, PERM and I-140, N-400, plus .ics calendar export. Not legal advice.", "programmingLanguage": "Python", "license": "https://opensource.org/licenses/MIT", "author": {"@type": "Person", "name": "Sumit Sakarkar"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is a Claude skill?", "acceptedAnswer": {"@type": "Answer", "text": "A Claude Agent Skill is a folder with a SKILL.md file: a short description that tells Claude when to use it, plus instructions, and optionally scripts or reference files. Claude loads it automatically when a request matches, in Claude Code, the Claude apps and the API."}}, {"@type": "Question", "name": "How do I create a Claude skill from a prompt?", "acceptedAnswer": {"@type": "Answer", "text": "Open the skill builder, describe the task in a sentence or two (what Claude should do, how you would ask for it, and any rules), and press Build. It refines your idea into a brief, writes the SKILL.md and checks it with skill-lint, then gives you an install command."}}, {"@type": "Question", "name": "Is the skill builder free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It runs on your own Claude account inside claude.ai, so there is no sign-up, API key or payment on this site. Each build uses a small amount of your normal Claude usage."}}, {"@type": "Question", "name": "Are generated skills safe to install?", "acceptedAnswer": {"@type": "Answer", "text": "Every generated skill is scanned by skill-lint for prompt injection, hidden text, credential access, data exfiltration, remote code and structure problems; skills that fail are not offered. Automated checks catch common problems, not all, so read a skill before you install it."}}, {"@type": "Question", "name": "How do I install a Claude skill?", "acceptedAnswer": {"@type": "Answer", "text": "In Claude Code, put the skill folder in ~/.claude/skills/<name>/ (git clone or unzip) and start a new session. In claude.ai or the Claude desktop app, upload the skill's .zip under Settings, Capabilities, Skills."}}, {"@type": "Question", "name": "How do I check if a Claude skill is malicious?", "acceptedAnswer": {"@type": "Answer", "text": "Run skill-lint on it before installing: python3 skill_lint.py path/to/skill. It gives a PASS, WARN, FAIL or BLOCK verdict and a 0-100 risk score, and can block unsafe skills automatically through Claude Code hooks."}}]}]</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d0e18);--ink:light-dark(#14110f,#ecebf2);--mut:light-dark(#596070,#a5aabb);--blue:light-dark(#1d2bd8,#8d96ff);--btn:light-dark(#1d2bd8,#4b56f2);--field:light-dark(#1d2bd8,#121650);--line:light-dark(#e2e4ea,#272a3b);--panel:light-dark(#f4f5f9,#151727);--card:light-dark(#ffffff,#141626);--ok:light-dark(#0f7a43,#5fd69a);--warn:light-dark(#9a6200,#f0c060);--bad:light-dark(#c0262d,#ff8a8f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none !important}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--blue)}
+h1,h2,h3{font-family:Spectral,Georgia,serif;font-weight:600;line-height:1.08;margin:0 0 .4em}
+h1{font-size:clamp(34px,4.8vw,52px)}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:21px}
+p{margin:0 0 1em;max-width:66ch}
+code{font:14px ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.alt{background:var(--panel)}
+nav{position:sticky;top:0;z-index:5;background:var(--field);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:8px max(5vw,16px);flex-wrap:wrap}
+nav a{text-decoration:none;color:#fff;font-size:15px;padding:10px 0;opacity:.9}
+nav a:hover,nav a:focus-visible{opacity:1;text-decoration:underline;text-underline-offset:5px}
+nav .me{font-family:Spectral,Georgia,serif;font-size:20px;font-weight:600;margin-right:auto;opacity:1}
+nav .ext{border:1.5px solid rgba(255,255,255,.55);border-radius:8px;padding:7px 12px;opacity:1}
+nav .ext:hover{background:rgba(255,255,255,.12);text-decoration:none}
+.hero{background:var(--field);color:#fff;padding-bottom:clamp(40px,6vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.hero h1{color:#fff}
+.hero .lede{font-size:18.5px;color:rgba(255,255,255,.86)}
+.hero .by{font-size:15.5px;color:rgba(255,255,255,.8);margin:18px 0 0}
+.hero .by a{color:#fff;font-weight:600}
+.trust{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.trust li{display:flex;gap:12px;align-items:flex-start;font-size:15.5px;color:rgba(255,255,255,.92)}
+.trust svg{flex:none;width:22px;height:22px;margin-top:1px}
+.app{background:var(--card);color:var(--ink);border-radius:16px;box-shadow:0 40px 80px -40px rgba(3,6,40,.7),0 0 0 1px rgba(255,255,255,.08);overflow:hidden}
+.app .bar{display:flex;align-items:center;gap:10px;padding:12px 18px;border-bottom:1px solid var(--line);font-size:14px;color:var(--mut)}
+.app .bar svg{width:18px;height:18px;color:var(--ok)}
+.app .body{padding:20px}
+label.q{display:block;font-weight:600;font-size:15px;margin-bottom:8px}
+textarea{width:100%;min-height:128px;padding:14px 16px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,sans-serif;resize:vertical}
+textarea:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 25%,transparent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.chips button{min-height:34px;padding:0 12px;font-weight:500;font-size:13.5px;border:1px solid var(--line);color:var(--ink);background:var(--panel);border-radius:99px}
+.chips button:hover{border-color:var(--blue)}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 18px;border-radius:9px;font:600 15px Inter,sans-serif;text-decoration:none;border:1.5px solid var(--btn);background:transparent;color:var(--blue);cursor:pointer}
+button.p,.btn.p{background:var(--btn);color:#fff}
+button.p:hover,.btn.p:hover{filter:brightness(1.08)}
+button:disabled{opacity:.55;cursor:default}
+button:focus-visible,.btn:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:12px}
+.row label{display:flex;gap:8px;align-items:center;font-size:15px;color:var(--mut);min-height:44px}
+.row input{width:18px;height:18px;accent-color:var(--btn)}
+.note{font-size:14px;color:var(--mut)}
+.stages{border-top:1px solid var(--line);background:var(--panel)}
+.stage{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;padding:13px 20px;border-bottom:1px solid var(--line)}
+.stage:last-child{border-bottom:0}
+.dot{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:13.5px;background:var(--card);color:var(--mut);border:1.5px solid var(--line)}
+.stage[data-s=run] .dot{border-color:var(--blue);color:var(--blue)}
+.stage[data-s=done] .dot{background:var(--ok);border-color:var(--ok);color:#fff}
+.stage[data-s=fail] .dot{background:var(--bad);border-color:var(--bad);color:#fff}
+.stage b{display:block;font-size:15.5px}
+.stage small{display:block;color:var(--mut);font-size:14px;line-height:1.45}
+.live{margin-top:8px;max-height:120px;overflow:auto;font:12.5px/1.5 ui-monospace,Menlo,monospace;color:var(--mut);white-space:pre-wrap;display:none}
+.stage[data-s=run] .live{display:block}
+#msg{margin-top:10px;font-size:15px}
+#msg:empty{display:none}
+#msg.err{color:var(--bad)}
+#result{display:none}
+.verdict{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:baseline;padding:16px 20px;border-radius:12px;background:var(--card);border:1px solid var(--line);margin:14px 0 22px}
+.verdict strong{font-family:Spectral,Georgia,serif;font-size:28px}
+.v-PASS{color:var(--ok)}.v-WARN{color:var(--warn)}.v-FAIL,.v-BLOCK{color:var(--bad)}
+.tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--line)}
+.tabs button{border:0;border-bottom:3px solid transparent;border-radius:0;color:var(--mut);min-height:44px;padding:0 12px;flex:none;background:none}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--blue)}
+pre.file{margin:0;padding:16px 18px;background:var(--card);border:1px solid var(--line);border-top:0;border-radius:0 0 10px 10px;font:13px/1.6 ui-monospace,Menlo,Consolas,monospace;overflow:auto;max-height:520px;white-space:pre-wrap;overflow-wrap:anywhere}
+.findings{list-style:none;padding:0;margin:8px 0 0}
+.findings li{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.findings code{font-size:13px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:22px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.card:hover{border-color:color-mix(in srgb,var(--blue) 45%,var(--line))}
+.card .ico{width:48px;height:48px;border-radius:12px;background:color-mix(in srgb,var(--blue) 12%,transparent);color:var(--blue);display:grid;place-items:center}
+.card .ico svg{width:26px;height:26px}
+.card h3{margin:0}
+.card p{margin:0;color:var(--mut);font-size:15.5px}
+.card .row{margin-top:auto;padding-top:4px}
+.tag{display:inline-block;font-size:13px;padding:2px 10px;border-radius:99px;background:var(--panel);color:var(--mut);margin:0 6px 6px 0}
+.tag.ok{background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;position:relative;padding:0 0 20px 50px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--btn);color:#fff;display:grid;place-items:center;font-weight:600;font-size:15px}
+.steps b{display:block}
+.cmd{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;margin:10px 0}
+.cmd pre{margin:0;padding:14px 16px;padding-right:90px;font:13px/1.6 ui-monospace,Menlo,monospace;overflow-x:auto;max-height:260px}
+.cmd button{position:absolute;top:7px;right:7px;min-height:34px;padding:0 12px;font-size:14px;background:var(--card)}
+.about{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center}
+.avatar{width:clamp(96px,13vw,148px);aspect-ratio:1;border-radius:50%;background:var(--field);color:#fff;display:grid;place-items:center;font:600 clamp(36px,5vw,56px) Spectral,Georgia,serif}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:8px 0 6px;font-size:15px;color:var(--mut)}
+.facts b{color:var(--ink)}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+footer{background:var(--field);color:rgba(255,255,255,.85);font-size:14.5px}
+footer a{color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+dialog{max-width:min(860px,94vw);width:100%;border:1px solid var(--line);border-radius:14px;padding:0;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(5,6,20,.55)}
+dialog header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+@media(max-width:960px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){nav .wrap>a.sec{display:none}.about{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.stage[data-s=run] .dot{animation:pulse 1.2s ease-in-out infinite}@keyframes pulse{50%{opacity:.45}}}
+
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hero .btn.w{background:#fff;color:#1d2bd8;border-color:#fff}
+.hero .btn.o{color:#fff;border-color:rgba(255,255,255,.7)}
+.mock .idea{border:1.5px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--bg);font-size:15.5px}
+.mock .res{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;padding:14px 20px;border-top:1px solid var(--line)}
+.mock .res strong{font-family:Spectral,Georgia,serif;font-size:24px;color:var(--ok)}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:17px;min-height:32px}
+.faq p{margin:10px 0 0;color:var(--mut)}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+  <a class="me" href="#about">Sumit Sakarkar</a>
+  <a class="sec" href="#builder">Skill builder</a>
+  <a class="sec" href="#skills">Skills</a>
+  <a class="sec" href="#how">How to</a>
+  <a class="sec" href="#faq">FAQ</a>
+  <a class="ext" href="https://github.com/sumit-sakarkar" rel="me">GitHub</a>
+  <a class="ext" href="https://www.linkedin.com/in/sumit-sakarkar" rel="me">LinkedIn</a>
+</div></nav>
+<main>
+<header class="band hero" id="builder"><div class="wrap">
+  <div>
+    <h1>Claude Skill Builder: turn a prompt into an installable Claude skill</h1>
+    <p class="lede">Describe what you want Claude to do better. The builder writes a complete Claude Agent Skill (SKILL.md) and checks it for security problems before you install it. Free, no sign-up, runs on your own Claude account.</p>
+    <div class="cta"><a class="btn w" href="https://claude.ai/artifact/37PXfuaBJ79U8hqdP7bSer">Open the skill builder</a><a class="btn o" href="#skills">Download ready-made skills</a></div>
+    <ul class="trust">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span><b>Runs on your own Claude account.</b> No API key, nothing to pay here.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><span><b>Security-checked</b> by open-source skill-lint before you see it.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h18M12 3v18"/><circle cx="12" cy="12" r="9"/></svg><span><b>Nothing is stored.</b> Your idea and the result stay with you.</span></li>
+    </ul>
+    <p class="by">Built by <a href="#about">Sumit Sakarkar</a>, data scientist · <a href="https://github.com/sumit-sakarkar">GitHub</a> · <a href="https://www.linkedin.com/in/sumit-sakarkar">LinkedIn</a></p>
+  </div>
+  <figure class="app mock" style="margin:0" aria-label="Illustration of the skill builder">
+    <div class="bar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>Skill builder · 3 steps</div>
+    <div class="body"><div class="idea">Turn my meeting notes into action items with owners and due dates</div></div>
+    <div class="stages">
+      <div class="stage" data-s="done"><span class="dot">✓</span><div><b>Refine the idea</b><small>A precise brief: triggers, steps and limits</small></div></div>
+      <div class="stage" data-s="done"><span class="dot">✓</span><div><b>Write the skill</b><small>SKILL.md following proven skill patterns</small></div></div>
+      <div class="stage" data-s="done"><span class="dot">✓</span><div><b>Security and quality check</b><small>Injection, hidden text, secrets, data leaks, remote code</small></div></div>
+    </div>
+    <div class="res"><strong>PASS</strong><span>Risk 0/100 (low)</span><span class="note">Illustration</span></div>
+  </figure>
+</div></header>
+
+<section class="band" id="skills"><div class="wrap">
+  <h2>Open-source Claude skills to download</h2>
+  <p>Free, MIT-licensed Claude Agent Skills, each scanned with skill-lint before release. Download the .zip or clone into <code>~/.claude/skills/</code>.</p>
+  <div class="cards"><article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>skill-lint</h3><div><span class="tag">security</span><span class="tag">static analysis</span><span class="tag">Claude Code hooks</span></div><p>Security scanner and linter for Claude skills. Detects prompt injection, hidden Unicode, credential theft, exfiltration and remote code, gives a 0-100 risk score, and blocks unsafe skills through Claude Code hooks.</p>
+<div class="cmd"><button type="button" data-copy="c-skill-lint">Copy</button><pre id="c-skill-lint">git clone https://github.com/sumit-sakarkar/skill-lint ~/.claude/skills/skill-lint</pre></div>
+<div class="row"><a class="btn p" href="https://github.com/sumit-sakarkar/skill-lint/archive/refs/heads/main.zip">Download .zip</a><a class="btn" href="https://github.com/sumit-sakarkar/skill-lint">View on GitHub</a></div></article><article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/><path d="m9 16 2 2 4-4"/></svg></div><h3>visa-docs-checklist</h3><div><span class="tag">immigration</span><span class="tag">deadlines</span><span class="tag">calendar export</span></div><p>US visa and green card document checklists with a deadline calculator: H-1B grace period, 240-day rule, OPT and STEM OPT, PERM and I-140, N-400, plus .ics calendar export. Not legal advice.</p>
+<div class="cmd"><button type="button" data-copy="c-visa-docs-checklist">Copy</button><pre id="c-visa-docs-checklist">git clone https://github.com/sumit-sakarkar/visa-docs-checklist ~/.claude/skills/visa-docs-checklist</pre></div>
+<div class="row"><a class="btn p" href="https://github.com/sumit-sakarkar/visa-docs-checklist/archive/refs/heads/main.zip">Download .zip</a><a class="btn" href="https://github.com/sumit-sakarkar/visa-docs-checklist">View on GitHub</a></div></article></div>
+</div></section>
+
+<section class="band alt" id="how"><div class="wrap two">
+  <div>
+    <h2>How to install a Claude skill</h2>
+    <ol class="steps">
+      <li><b>Claude Code, with git</b>Clone the repository into <code>~/.claude/skills/&lt;skill-name&gt;</code>, then start a new session.</li>
+      <li><b>Claude Code, without git</b>Download the .zip, unzip it, rename the folder to the skill's name (drop <code>-main</code>) and move it into <code>~/.claude/skills/</code>.</li>
+      <li><b>claude.ai or the Claude desktop app</b>Open Settings, find Skills under Capabilities, upload the .zip and turn it on.</li>
+      <li><b>Check it loaded</b>Ask something the skill is for; Claude names the skill when it uses it.</li>
+    </ol>
+  </div>
+  <div>
+    <h2>How to create a Claude skill from a prompt</h2>
+    <ol class="steps">
+      <li><b>Name the job, not the tool</b>"Turn meeting notes into action items with owners and dates" beats "a notes skill".</li>
+      <li><b>Say how you would ask for it</b>Include a phrase you would really type, so the skill triggers at the right moment.</li>
+      <li><b>Add the rules that matter</b>Formats, limits, and what good output looks like.</li>
+      <li><b>Build, review, install</b>Use the <a href="https://claude.ai/artifact/37PXfuaBJ79U8hqdP7bSer">skill builder</a>, read the security verdict, and paste the install command.</li>
+    </ol>
+  </div>
+</div></section>
+
+<section class="band faq" id="faq"><div class="wrap">
+  <h2>Frequently asked questions</h2>
+  <details><summary>What is a Claude skill?</summary><p>A Claude Agent Skill is a folder with a SKILL.md file: a short description that tells Claude when to use it, plus instructions, and optionally scripts or reference files. Claude loads it automatically when a request matches, in Claude Code, the Claude apps and the API.</p></details><details><summary>How do I create a Claude skill from a prompt?</summary><p>Open the skill builder, describe the task in a sentence or two (what Claude should do, how you would ask for it, and any rules), and press Build. It refines your idea into a brief, writes the SKILL.md and checks it with skill-lint, then gives you an install command.</p></details><details><summary>Is the skill builder free?</summary><p>Yes. It runs on your own Claude account inside claude.ai, so there is no sign-up, API key or payment on this site. Each build uses a small amount of your normal Claude usage.</p></details><details><summary>Are generated skills safe to install?</summary><p>Every generated skill is scanned by skill-lint for prompt injection, hidden text, credential access, data exfiltration, remote code and structure problems; skills that fail are not offered. Automated checks catch common problems, not all, so read a skill before you install it.</p></details><details><summary>How do I install a Claude skill?</summary><p>In Claude Code, put the skill folder in ~/.claude/skills/&lt;name&gt;/ (git clone or unzip) and start a new session. In claude.ai or the Claude desktop app, upload the skill's .zip under Settings, Capabilities, Skills.</p></details><details><summary>How do I check if a Claude skill is malicious?</summary><p>Run skill-lint on it before installing: python3 skill_lint.py path/to/skill. It gives a PASS, WARN, FAIL or BLOCK verdict and a 0-100 risk score, and can block unsafe skills automatically through Claude Code hooks.</p></details>
+</div></section>
+
+<section class="band alt" id="about"><div class="wrap about">
+  <div class="avatar" aria-hidden="true">SS</div>
+  <div>
+    <h2>About Sumit Sakarkar</h2>
+    <div class="facts"><span><b>Role</b> Data scientist</span><span><b>Focus</b> AI tooling, Claude skills, machine learning</span><span><b>Open source</b> skill-lint, visa-docs-checklist</span></div>
+    <p>I'm a data scientist who builds open-source tools that make Claude more useful and safer to extend: a security scanner for Claude skills, practical skills for everyday problems, and a free builder that turns a prompt into a working skill.</p>
+    <div class="links"><a class="btn p" href="https://github.com/sumit-sakarkar" rel="me">GitHub: sumit-sakarkar</a><a class="btn" href="https://www.linkedin.com/in/sumit-sakarkar" rel="me">LinkedIn</a><a class="btn" href="https://claude.ai/artifact/37PXfuaBJ79U8hqdP7bSer">Skill builder</a></div>
+  </div>
+</div></section>
+</main>
+<footer class="band"><div class="wrap">
+  <span>© 2026 Sumit Sakarkar · Skills are provided as is; review before use. Not affiliated with Anthropic.</span>
+  <span><a href="https://github.com/sumit-sakarkar">github.com/sumit-sakarkar</a></span>
+</div></footer>
+<script>
+{
+  document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', async () => {
+    const t = document.getElementById(b.dataset.copy).textContent;
+    try { await navigator.clipboard.writeText(t); b.textContent = 'Copied'; } catch (e) { b.textContent = 'Select and copy'; }
+    setTimeout(() => { b.textContent = 'Copy'; }, 1800);
+  }));
+}
+</script>
+</body>
+</html>
